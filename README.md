@@ -1,4 +1,5 @@
-<H1 align="center">MojoLauncher crack 😁 deneme yaptım</H1>
+<H1 align="center">MojoLauncher crack 😁 deneme yaptım
+tek bir haritada oynama</H1>
 
 <a href="./README_RU.md">Readme на русском</a>
 
